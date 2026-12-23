@@ -1,6 +1,6 @@
 # SEMAFOR image communication demos
 
-Run the demo commands from the repository root. 
+Run the demo commands from the repository root. (in jetson ~/Projects/1d-tokenizer, in the laptop: ~/Documents/Workspace/1d-tokenizer) 
 For the serial demos, also install `pyserial` in the same Python environment (`python -m pip install pyserial`). The demos use the pretrained TiTok checkpoint `yucornetto/tokenizer_titok_sl256_vq8k_imagenet`.
 - `titok_codec/`: shared encoder, decoder, token serialization, and standalone demos.
 - `pc_comms/`: TCP sender and receiver.
