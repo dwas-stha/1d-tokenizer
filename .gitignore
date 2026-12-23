@@ -1,0 +1,15 @@
+# Python environments and caches
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Local input data
+inputs/
+benchmark_datasets/
+
+# Generated results
+outputs/
+benchmark_results/
+compressed_bits/
+received_serial/
