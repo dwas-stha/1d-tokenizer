@@ -23,7 +23,7 @@ Set `port` and `baudrate` at the top of each serial script (defaults: `/dev/ttyU
 1. On the receiving device, run `python -m serial_comms.serial_rx`.
 2. On the encoding device, run `python -m serial_comms.serial_tx`.
 
-The receiver waits for the first bytes, then reads up to 416 bytes and rejects an incomplete payload on timeout. It saves `outputs/serial/received_payload.bin` and `outputs/serial/reconstructed.png` and exits after one image. Restart it before sending another image.
+The receiver keeps the serial port open until Ctrl+C. It reads one 416-byte payload at a time, discards incomplete payloads on timeout, and overwrites `outputs/serial/received_payload.bin` and `outputs/serial/reconstructed.png` after each successful decode. Set `SHOW_IMAGE = True` in `serial_comms/serial_rx.py` to refresh a local Matplotlib preview.
 
 ## Standalone
 
